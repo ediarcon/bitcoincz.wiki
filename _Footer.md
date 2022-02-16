@@ -1,0 +1,1 @@
+![Welcome to BitcoinCZ](https://i.imgur.com/AKb6A1q.png)
