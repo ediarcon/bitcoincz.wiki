@@ -7,7 +7,7 @@ Download the new BCZ wallet and wait until fully synced.
 ## Step 2: 
 Open wallet and enable Cold staking by clicking on (1) in picture below.The Cold staking tab (2) will now be visible.
 
-![](https://i.imgur.com/FPU3oBU.png)
+![](https://i.imgur.com/Vyj0gO2.png)
 
 ## Step 3: 
 Make a new receiving address (owner address) , and send all the coins you want tostake to that address (give it a label to make it easier later, i named mine “Cold stakin”).
@@ -35,7 +35,7 @@ Cold staking address:
 Hit the “Delegate” button and send the contract. This is not sending your coins
 anywhere, they will still be in your wallet, it is sending the Cold staking delegate contract sothat your coins can start Cold staking .
 
-![](https://i.imgur.com/S11xgxZ.png)
+![](https://i.imgur.com/kVDtSr0.png)
 
 ## Step 10: 
 In order for us to receive rewards, our address must be white listed. Fill in the form in which you indicate the following: 1 the cold staking address 2 the owner’s address 3 the amount of BCZ you want to use If everything is correct, it will confirm and activate it.
@@ -47,3 +47,5 @@ You can bet as many BCZs as you want, if you want to add more, just repeat the s
 To solve doubts or possible problems, do not hesitate to join our Discord channel, our community will be happy to help you.
 
 [Discord](https://discord.gg/SRmwtFsWFr)
+
+![](https://i.imgur.com/8yaNGIQ.png?1)  _The BitcoinCZ Team_
