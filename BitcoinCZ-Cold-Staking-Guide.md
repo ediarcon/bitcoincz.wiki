@@ -1,4 +1,3 @@
-# # Welcome to the BitcoinCZ wiki!
 
 This is just a simplified guide for Cold staking if you are going to use BCZ ’s staking wallet, you will only need whatever wallet you store your coins in now and the BCZ Cold staking address.
 
