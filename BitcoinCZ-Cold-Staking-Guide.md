@@ -25,7 +25,7 @@ Label it if you want , in the label section.
 The address you made in step 3 is the owner address. Enter it into the owneraddress field.
 
 ## Step 8: 
-Enter the amount of coins you wish to stake from that staking address that youmade in step 3.
+Enter the amount of coins you wish to stake  that staking address that youmade in step 3.
 
 Cold staking address:
 
@@ -38,7 +38,7 @@ anywhere, they will still be in your wallet, it is sending the Cold staking dele
 ![](https://i.imgur.com/kVDtSr0.png)
 
 ## Step 10: 
-In order for us to receive rewards, our address must be white listed. Fill in the form in which you indicate the following: 1 the cold staking address 2 the owner’s address 3 the amount of BCZ you want to use If everything is correct, it will confirm and activate it.
+In order for us to receive rewards, our address must be white listed. Fill in the [form](https://www.bitcoincz.net/cold-staking/) in which you indicate the following: 1 the cold staking address 2 the owner’s address 3 the amount of BCZ you want to use If everything is correct, it will confirm and activate it.
 
 Done, you are already cold betting, you can close your wallet as it works without being connected.
 
